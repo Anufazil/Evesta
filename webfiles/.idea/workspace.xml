@@ -1,0 +1,1323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="2a96c6f3-e296-4f53-8fd4-ab01b422c23a" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageDataManager">
+    <SUITE FILE_PATH="coverage/evesta$Test__static_login_css_main_css.coverage" NAME="Test: static.login.css.main.css Coverage Results" MODIFIED="1764841585074" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/evesta$event_list_web.coverage" NAME="event_list_web Coverage Results" MODIFIED="1773490834728" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FileEditorManager">
+    <leaf>
+      <file leaf-file-name="views.py" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/myapp/views.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="212">
+              <caret line="14" column="4" lean-forward="false" selection-start-line="14" selection-start-column="4" selection-end-line="14" selection-end-column="4" />
+              <folding>
+                <element signature="e#0#35#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>admin_user</find>
+      <find>accept</find>
+      <find>blockuser</find>
+      <find>coordinator_viewfeedback</find>
+      <find>login_po</find>
+      <find>loginpost</find>
+      <find>change_passwordpost_user</find>
+      <find>coordinator_verifyevent</find>
+      <find>coordinator_viewevent</find>
+      <find>admin_Event</find>
+      <find>profile</find>
+      <find>admin_reply_post</find>
+      <find>coord_accept_event</find>
+      <find>admin_complaints</find>
+      <find>admin_home</find>
+      <find>you have</find>
+      <find>Evesta</find>
+      <find>Kaiadmin</find>
+      <find>Hizr</find>
+      <find>hizr</find>
+      <find>notification</find>
+      <find>no</find>
+      <find>lat</find>
+      <find>calculate_distance</find>
+      <find>AspectBasedEventRecommendation</find>
+      <find>popular_event_ids</find>
+      <find>view_events</find>
+      <find>view_user</find>
+      <find>User_viewchat</find>
+      <find>get_new_events</find>
+    </findStrings>
+    <replaceStrings>
+      <replace>adminn/</replace>
+      <replace>/static/login</replace>
+      <replace>/static</replace>
+      <replace>Evesta</replace>
+    </replaceStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/static/login/css/main.css" />
+        <option value="$PROJECT_DIR$/templates/coordinator/sendreply.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/coordinator.html" />
+        <option value="$PROJECT_DIR$/evesta/urls.py" />
+        <option value="$PROJECT_DIR$/templates/index.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/coordv.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/coordadd.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/editcoord.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/add_event.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/edit_event.html" />
+        <option value="$PROJECT_DIR$/evesta/settings.py" />
+        <option value="$PROJECT_DIR$/templates/adminn/feedback.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/reply.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/user.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/viewfeedback.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/view_event.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/Events.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/verifyevent.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/complaint.html" />
+        <option value="$PROJECT_DIR$/templates/adminn/admin_index.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/viewcomplaint.html" />
+        <option value="$PROJECT_DIR$/templates/coordinator/coordinator_index.html" />
+        <option value="$PROJECT_DIR$/myapp/event_list_web.py" />
+        <option value="$PROJECT_DIR$/myapp/urls.py" />
+        <option value="$PROJECT_DIR$/myapp/models.py" />
+        <option value="$PROJECT_DIR$/myapp/views.py" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-11" />
+    <option name="y" value="-11" />
+    <option name="width" value="1942" />
+    <option name="height" value="1030" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scratches" />
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="evesta" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="evesta" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\beena\Downloads\evesta\evesta\myapp" />
+      <recent name="C:\Users\shaba\evesta\templates\adminn" />
+      <recent name="C:\Users\shaba\evesta\static\home" />
+      <recent name="C:\Users\shaba\evesta\static\login\images" />
+      <recent name="C:\Users\shaba\evesta\static\login" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\shaba\evesta\templates" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="Django server.evesta">
+    <configuration default="false" name="Test: static.login.css.main.css" type="DjangoTestsConfigurationType" factoryName="Django tests" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="static.login.css.main.css" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="false" name="event_list_web" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/event_list_web.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="DjangoTestsConfigurationType" factoryName="Django tests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerJest" factoryName="Jest">
+      <node-interpreter value="project" />
+      <working-dir value="" />
+      <envs />
+      <scope-kind value="ALL" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerProtractor" factoryName="Protractor">
+      <config-file value="" />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="PyBehaveRunConfigurationType" factoryName="Behave">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PyLettuceRunConfigurationType" factoryName="Lettuce">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Python.DjangoServer" factoryName="Django server">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <module name="evesta" />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.npm" factoryName="npm">
+      <command value="run" />
+      <scripts />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Unittests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method />
+    </configuration>
+    <configuration default="false" name="index.html" type="JavascriptDebugType" factoryName="JavaScript Debug" nameIsGenerated="true" uri="http://localhost:63342/evesta/templates/index.html">
+      <method />
+    </configuration>
+    <configuration default="false" name="evesta" type="Python.DjangoServer" factoryName="Django server" singleton="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="DJANGO_SETTINGS_MODULE" value="evesta.settings" />
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="C:\Program Files\Python313\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="evesta" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="0.0.0.0" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="http://127.0.0.1:8000/myapp/login_get" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <list size="4">
+      <item index="0" class="java.lang.String" itemvalue="JavaScript Debug.index.html" />
+      <item index="1" class="java.lang.String" itemvalue="Django server.evesta" />
+      <item index="2" class="java.lang.String" itemvalue="Django tests.Test: static.login.css.main.css" />
+      <item index="3" class="java.lang.String" itemvalue="Python.event_list_web" />
+    </list>
+    <recent_temporary>
+      <list size="2">
+        <item index="0" class="java.lang.String" itemvalue="Python.event_list_web" />
+        <item index="1" class="java.lang.String" itemvalue="Django tests.Test: static.login.css.main.css" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2a96c6f3-e296-4f53-8fd4-ab01b422c23a" name="Default" comment="" />
+      <created>1764219161030</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764219161030</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TestHistory">
+    <history-entry file="Test__static_login_css_main_css - 2025.12.04 at 15h 16m 27s.xml">
+      <configuration name="Test: static.login.css.main.css" configurationId="DjangoTestsConfigurationType" />
+    </history-entry>
+  </component>
+  <component name="TodoView">
+    <todo-panel id="selected-file">
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+    <todo-panel id="all">
+      <are-packages-shown value="true" />
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-11" y="-11" width="1942" height="1030" extended-state="0" />
+    <layout>
+      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.26914895" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32932693" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.453125" sideWeight="0.50216216" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.26187718" sideWeight="0.49783784" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32932693" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.8783314" sideWeight="0.49783784" order="10" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32932693" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+    <layout-to-restore>
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33894232" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32932693" sideWeight="0.5" order="10" side_tool="false" content_ui="tabs" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.28870293" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32932693" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+    </layout-to-restore>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="processedProjectFiles" value="true" />
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <option name="time" value="7" />
+    </breakpoint-manager>
+    <watches-manager />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/demo2.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/demo3.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/demo4.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/demo6.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/demo5.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/logo_dark.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/logo_dark.svg">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/kaiadmin/logo_light.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/admin.html" />
+    <entry file="file://$PROJECT_DIR$/static/home/assets/js/core/bootstrap.min.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2955">
+          <caret line="5" column="30008" lean-forward="false" selection-start-line="5" selection-start-column="30008" selection-end-line="5" selection-end-column="30008" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/AppData/Roaming/Python/Python313/site-packages/setuptools/tests/namespaces.py" />
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/arashmil.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/bg-404.jpeg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/blogpost.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/chadengle.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/img-shadow.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/jm_denis.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/logoproduct.svg">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/profile.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/profile2.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/home/assets/img/sauro.jpg">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/sendreply.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="175">
+          <caret line="7" column="6" lean-forward="false" selection-start-line="7" selection-start-column="6" selection-end-line="7" selection-end-column="6" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/static/home/maps/googlemaps.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="275">
+          <caret line="11" column="21" lean-forward="false" selection-start-line="11" selection-start-column="21" selection-end-line="11" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-924">
+          <caret line="40" column="68" lean-forward="false" selection-start-line="40" selection-start-column="68" selection-end-line="40" selection-end-column="68" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python310/Lib/site-packages/MySQLdb/cursors.py" />
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python310/Lib/json/encoder.py" />
+    <entry file="file://$PROJECT_DIR$/evesta/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="334">
+          <caret line="26" column="0" lean-forward="true" selection-start-line="26" selection-start-column="0" selection-end-line="26" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/coordv.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-917">
+          <caret line="19" column="5" lean-forward="true" selection-start-line="19" selection-start-column="5" selection-end-line="19" selection-end-column="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/edit_event.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1550">
+          <caret line="62" column="52" lean-forward="false" selection-start-line="62" selection-start-column="52" selection-end-line="62" selection-end-column="52" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/feedback.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1625">
+          <caret line="65" column="25" lean-forward="false" selection-start-line="65" selection-start-column="25" selection-end-line="65" selection-end-column="25" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python310/Lib/site-packages/django/core/management/base.py" />
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/viewfeedback.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="475">
+          <caret line="19" column="19" lean-forward="false" selection-start-line="19" selection-start-column="19" selection-end-line="19" selection-end-column="19" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/view_event.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1725">
+          <caret line="69" column="17" lean-forward="false" selection-start-line="69" selection-start-column="17" selection-end-line="69" selection-end-column="17" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/add_event.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1650">
+          <caret line="66" column="0" lean-forward="false" selection-start-line="66" selection-start-column="0" selection-end-line="66" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/coordadd.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2500">
+          <caret line="100" column="20" lean-forward="false" selection-start-line="100" selection-start-column="20" selection-end-line="100" selection-end-column="20" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/editcoord.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2900">
+          <caret line="116" column="21" lean-forward="false" selection-start-line="116" selection-start-column="21" selection-end-line="116" selection-end-column="21" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/user.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1625">
+          <caret line="65" column="25" lean-forward="false" selection-start-line="65" selection-start-column="25" selection-end-line="65" selection-end-column="25" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/reply.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1550">
+          <caret line="62" column="59" lean-forward="false" selection-start-line="62" selection-start-column="43" selection-end-line="62" selection-end-column="59" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/complaint.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="308">
+          <caret line="75" column="26" lean-forward="false" selection-start-line="75" selection-start-column="26" selection-end-line="75" selection-end-column="26" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/Events.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="959">
+          <caret line="95" column="5" lean-forward="false" selection-start-line="95" selection-start-column="5" selection-end-line="95" selection-end-column="5" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/verifyevent.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="884">
+          <caret line="120" column="17" lean-forward="false" selection-start-line="120" selection-start-column="17" selection-end-line="120" selection-end-column="17" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/viewcomplaint.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="386">
+          <caret line="65" column="25" lean-forward="true" selection-start-line="65" selection-start-column="25" selection-end-line="65" selection-end-column="25" />
+          <folding>
+            <marker date="1773480684855" expanded="true" signature="51:1673" ph="{% block body ... %}" />
+            <marker date="1773480684855" expanded="true" signature="75:1075" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="115:240" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="249:334" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="346:532" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="545:667" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="677:740" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="766:808" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="826:1001" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="1025:1067" ph="{...}" />
+            <marker date="1773480684855" expanded="true" signature="1102:1656" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="1152:1648" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="1165:1289" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="1300:1636" ph="{% for i in data ... %}" />
+            <marker date="1773480684855" expanded="true" signature="1331:1614" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="1460:1600" ph="..." />
+            <marker date="1773480684855" expanded="true" signature="1535:1582" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/adminn/admin_index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="839">
+          <caret line="218" column="52" lean-forward="false" selection-start-line="218" selection-start-column="50" selection-end-line="218" selection-end-column="52" />
+          <folding>
+            <marker date="1773480408591" expanded="true" signature="2:17" ph="&lt;!DOCTYPE htm... %}" />
+            <marker date="1773480408591" expanded="true" signature="35:26772" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="44:1373" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="173:273" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="284:391" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="515:961" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="536:946" ph="{...}" />
+            <marker date="1773480408591" expanded="true" signature="621:857" ph="{...}" />
+            <marker date="1773480408591" expanded="true" signature="643:800" ph="[...]" />
+            <marker date="1773480408591" expanded="true" signature="887:937" ph="{...}" />
+            <marker date="1773480408591" expanded="true" signature="1382:26764" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1408:24410" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1488:4351" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1523:2240" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1619:2190" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1660:1693" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1694:1733" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1770:2051" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1831:1901" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="1963:2032" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2100:2173" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2304:4338" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2344:4323" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2387:4306" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2430:2759" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2450:2739" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2798:2999" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="2847:2922" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3035:3232" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3093:3212" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3268:3444" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3314:3424" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3480:3654" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3527:3634" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3690:3869" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3740:3849" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3905:4083" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="3957:4063" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4119:4288" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4166:4268" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4410:17983" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4444:17968" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4485:5406" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4585:5352" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4634:4871" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4656:4852" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4910:5205" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="4973:5047" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5111:5184" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5256:5333" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5455:17866" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5606:17849" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5626:6243" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5794:6222" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5846:6035" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="5917:6010" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6061:6199" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6323:17830" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6344:7297" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6469:6805" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6882:7275" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="6952:7251" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7000:7223" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7032:7194" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7369:11459" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7391:7770" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7793:11437" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7968:8275" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="7996:8249" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8300:11192" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8373:11166" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8424:11137" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8463:9079" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8515:8743" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8551:8708" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="8799:9048" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9118:9728" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9170:9399" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9206:9364" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9455:9697" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9767:10457" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9819:10044" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="9855:10009" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10100:10426" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10219:10320" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10496:11106" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10548:10773" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10584:10738" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="10829:11075" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11217:11413" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11286:11387" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11532:15308" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11554:11805" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11881:15286" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="11936:12098" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12169:15261" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12225:15234" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12271:15205" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12337:12715" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12398:12684" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12479:12584" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12781:13210" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12842:13179" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="12878:13083" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13276:13649" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13337:13618" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13416:13519" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13715:14151" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13776:14120" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="13812:14022" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14217:14665" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14278:14634" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14314:14535" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14731:15174" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14792:15143" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="14828:15043" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="15381:17810" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="15403:16090" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="15639:15876" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="15667:15849" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="15928:16067" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16165:17788" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16236:17764" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16263:17120" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16310:17092" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16360:16636" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16394:16603" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16683:17061" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="16832:17028" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="17147:17737" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="17910:17953" ph="{% block body ... %}" />
+            <marker date="1773480408591" expanded="true" signature="18089:24364" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18168:24260" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18201:24245" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18240:20918" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18313:20899" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18338:18489" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18514:18656" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18681:18825" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="18850:18998" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19023:19166" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19191:19335" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19360:19501" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19526:19669" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19717:19860" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="19885:20028" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20053:20198" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20223:20372" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20397:20541" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20566:20711" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20736:20878" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="20957:23577" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21032:23558" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21057:21195" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21220:21358" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21383:21523" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21548:21692" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21717:21856" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="21881:22021" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22046:22183" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22208:22356" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22404:22543" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22568:22707" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22732:22873" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="22898:23043" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23068:23208" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23233:23374" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23399:23537" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23616:24228" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23685:24209" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23710:23850" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="23875:24023" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="24048:24188" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="24296:24351" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="25995:26754" ph="..." />
+            <marker date="1773480408591" expanded="true" signature="26065:26242" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+            <marker date="1773480408591" expanded="true" signature="26315:26490" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+            <marker date="1773480408591" expanded="true" signature="26563:26739" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/coordinator/coordinator_index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3349">
+          <caret line="326" column="48" lean-forward="false" selection-start-line="326" selection-start-column="48" selection-end-line="326" selection-end-column="48" />
+          <folding>
+            <marker date="1773480901312" expanded="true" signature="2:17" ph="&lt;!DOCTYPE htm... %}" />
+            <marker date="1773480901312" expanded="true" signature="35:30093" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="44:1373" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="173:273" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="284:391" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="515:961" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="536:946" ph="{...}" />
+            <marker date="1773480901312" expanded="true" signature="621:857" ph="{...}" />
+            <marker date="1773480901312" expanded="true" signature="643:800" ph="[...]" />
+            <marker date="1773480901312" expanded="true" signature="887:937" ph="{...}" />
+            <marker date="1773480901312" expanded="true" signature="1382:30085" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1408:27731" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1488:4178" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1523:2257" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1619:2207" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1660:1693" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1694:1733" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1787:2068" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1848:1918" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="1980:2049" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2117:2190" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2315:4165" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2355:4150" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2398:4133" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2441:2765" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2461:2745" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2804:3005" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="2853:2928" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3041:3233" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3100:3213" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3271:3461" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3328:3441" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3497:3686" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3557:3666" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3722:3910" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3784:3890" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3946:4115" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="3993:4095" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4237:21304" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4271:21289" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4312:5233" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4412:5179" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4461:4698" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4483:4679" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4737:5032" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4800:4874" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="4938:5011" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5083:5160" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5282:21187" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5433:21170" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5453:6070" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5621:6049" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5673:5862" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5744:5837" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="5888:6026" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6150:21151" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6171:7124" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6296:6632" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6709:7102" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6779:7078" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6827:7050" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="6859:7021" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="7196:11286" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="7218:7597" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="7620:11264" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="7795:8102" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="7823:8076" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8127:11019" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8200:10993" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8251:10964" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8290:8906" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8342:8570" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8378:8535" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8626:8875" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8945:9555" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="8997:9226" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9033:9191" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9282:9524" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9594:10284" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9646:9871" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9682:9836" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="9927:10253" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="10046:10147" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="10323:10933" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="10375:10600" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="10411:10565" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="10656:10902" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11044:11240" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11113:11214" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11358:14796" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11380:11809" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11832:14774" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="11996:12154" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12047:12128" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12179:14524" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12244:14498" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12295:14469" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12334:12769" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12401:12498" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12554:12738" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12808:13310" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="12875:12970" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13026:13279" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13077:13173" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13349:13969" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13401:13629" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13437:13594" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13685:13938" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="13736:13832" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14008:14438" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14074:14167" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14223:14407" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14549:14750" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14618:14724" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14868:18644" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="14890:15141" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15217:18622" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15272:15434" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15505:18597" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15561:18570" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15607:18541" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15673:16051" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15734:16020" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="15815:15920" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16117:16546" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16178:16515" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16214:16419" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16612:16985" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16673:16954" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="16752:16855" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17051:17487" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17112:17456" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17148:17358" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17553:18001" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17614:17970" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="17650:17871" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18067:18510" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18128:18479" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18164:18379" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18702:21131" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18724:19411" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18960:19197" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="18988:19170" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19249:19388" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19486:21109" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19557:21085" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19584:20441" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19631:20413" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19681:19957" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="19715:19924" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="20004:20382" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="20153:20349" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="20468:21058" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21231:21274" ph="{% block body ... %}" />
+            <marker date="1773480901312" expanded="true" signature="21410:27685" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21489:27581" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21522:27566" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21561:24239" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21634:24220" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21659:21810" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="21835:21977" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22002:22146" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22171:22319" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22344:22487" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22512:22656" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22681:22822" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="22847:22990" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23038:23181" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23206:23349" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23374:23519" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23544:23693" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23718:23862" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="23887:24032" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24057:24199" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24278:26898" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24353:26879" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24378:24516" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24541:24679" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24704:24844" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="24869:25013" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25038:25177" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25202:25342" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25367:25504" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25529:25677" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25725:25864" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="25889:26028" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26053:26194" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26219:26364" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26389:26529" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26554:26695" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26720:26858" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="26937:27549" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="27006:27530" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="27031:27171" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="27196:27344" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="27369:27509" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="27617:27672" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="29316:30075" ph="..." />
+            <marker date="1773480901312" expanded="true" signature="29386:29563" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+            <marker date="1773480901312" expanded="true" signature="29636:29811" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+            <marker date="1773480901312" expanded="true" signature="29884:30060" ph="{&quot;type&quot;: &quot;line&quot;...}" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/AppData/Roaming/Python/Python313/site-packages/django/db/models/aggregates.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="150">
+          <caret line="167" column="8" lean-forward="false" selection-start-line="167" selection-start-column="8" selection-end-line="167" selection-end-column="8" />
+          <folding>
+            <marker date="1758951475207" expanded="true" signature="0:68" ph="&quot;&quot;&quot;...&quot;&quot;&quot;" />
+            <marker date="1758951475207" expanded="false" signature="70:414" ph="import ..." />
+            <marker date="1758951475207" expanded="true" signature="427:532" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="558:3842" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="912:1345" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="1379:1538" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="1577:1689" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="1735:1824" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="1948:3294" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2122:2433" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2234:2433" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2288:2433" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2467:3230" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2480:2599" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2725:3230" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="2769:3230" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="3345:3549" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="3886:4204" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="3910:3998" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="4238:4256" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="4318:5667" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="4415:5598" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="4484:5151" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="4679:5151" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="5169:5598" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="5701:5912" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="5984:6062" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="6088:7150" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="6334:6610" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="6662:7150" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="6876:7127" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="6906:7035" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7174:7226" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7250:7302" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7354:7683" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7448:7560" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7594:7683" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7730:7808" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7862:8184" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="7958:8064" ph="..." />
+            <marker date="1758951475207" expanded="true" signature="8098:8184" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/evesta/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-141">
+          <caret line="50" column="1" lean-forward="true" selection-start-line="50" selection-start-column="1" selection-end-line="50" selection-end-column="1" />
+          <folding>
+            <marker date="1773478763301" expanded="true" signature="0:305" ph="&quot;&quot;&quot;Django settings for evesta project....&quot;&quot;&quot;" />
+            <marker date="1773478763301" expanded="false" signature="306:340" ph="import ..." />
+            <marker date="1773478763301" expanded="true" signature="459:661" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="893:1110" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="1127:1526" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="1572:2025" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="1578:2022" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="1759:2015" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="1795:2004" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2075:2149" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2164:2370" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2181:2368" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2374:2474" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2504:2898" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2510:2607" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2615:2702" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2710:2798" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2806:2895" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="2902:2977" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="3056:3156" ph="..." />
+            <marker date="1773478763301" expanded="true" signature="3300:3405" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="167">
+          <caret line="15" column="9" lean-forward="false" selection-start-line="15" selection-start-column="4" selection-end-line="15" selection-end-column="9" />
+          <folding>
+            <marker date="1773478764402" expanded="true" signature="0:72" ph="import ..." />
+            <marker date="1773478764402" expanded="true" signature="139:429" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="462:754" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="787:1287" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="1318:1605" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="1643:1834" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="1868:2068" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="2100:2394" ph="..." />
+            <marker date="1773478764402" expanded="true" signature="2429:2620" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/event_list_web.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="391">
+          <caret line="23" column="42" lean-forward="false" selection-start-line="23" selection-start-column="42" selection-end-line="23" selection-end-column="42" />
+          <folding>
+            <marker date="1773491424276" expanded="true" signature="28:1435" ph="..." />
+            <marker date="1773491424276" expanded="true" signature="238:319" ph="..." />
+            <marker date="1773491424276" expanded="true" signature="740:1397" ph="..." />
+            <marker date="1773491424276" expanded="true" signature="1006:1355" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/events_cache.json">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="68">
+          <caret line="7" column="32" lean-forward="true" selection-start-line="7" selection-start-column="32" selection-end-line="7" selection-end-column="32" />
+          <folding>
+            <marker date="1773564104291" expanded="false" signature="1:87" ph="import ..." />
+            <marker date="1773564104291" expanded="true" signature="104:3258" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="212">
+          <caret line="14" column="4" lean-forward="false" selection-start-line="14" selection-start-column="4" selection-end-line="14" selection-end-column="4" />
+          <folding>
+            <element signature="e#0#35#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>
